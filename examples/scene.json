@@ -1,0 +1,37 @@
+{
+  "width": 2172,
+  "height": 724,
+  "whiteFooter": 653,
+  "labels": [
+    {
+      "x": 362,
+      "y": 704,
+      "size": 54,
+      "text": "(a) Panel A",
+      "width": 660,
+      "font": 3,
+      "color": "#091c40",
+      "left": false
+    },
+    {
+      "x": 1086,
+      "y": 704,
+      "size": 54,
+      "text": "(b) Panel B",
+      "width": 660,
+      "font": 3,
+      "color": "#091c40",
+      "left": false
+    },
+    {
+      "x": 1410,
+      "y": 704,
+      "size": 54,
+      "text": "(c) Panel C",
+      "width": 660,
+      "font": 3,
+      "color": "#091c40",
+      "left": false
+    }
+  ]
+}

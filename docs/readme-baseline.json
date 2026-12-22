@@ -1,0 +1,144 @@
+{
+  "schema": "readme-inventory/1.0",
+  "sha256_raw": "0b8bc69b48b1e4a08efa47a59b2e58cde10a8f7f80527d6ecdd10fbc2310ce15",
+  "content_sha256": "0ecd2d49f9c2728d9fbc4b5455b4284910eea5f3f8a1d657b67b569180bd9196",
+  "stats": {
+    "lines": 45,
+    "blocks": 16,
+    "headings": 4,
+    "code_blocks": 3,
+    "links": 6,
+    "images": 0,
+    "inline_code": 0,
+    "numbers": 7
+  },
+  "blocks": [
+    {
+      "kind": "heading",
+      "text": "figure-forge-sr"
+    },
+    {
+      "kind": "paragraph",
+      "text": "给科研插图做 4× 超分辨率，在最终分辨率重绘文字，再压缩 PNG 并核对每个 RGBA 像素。适用于本地 Agent 与命令行。图像处理无需 API 密钥。"
+    },
+    {
+      "kind": "heading",
+      "text": "快速使用"
+    },
+    {
+      "kind": "paragraph",
+      "text": "在 Apple Silicon Mac 上准备 Node.js 22.12+ 和 npm。克隆后进入仓库，运行以下命令安装到通用技能目录。可将参数改成目标 Agent 的技能父目录。安装器拒绝覆盖已有同名目录。"
+    },
+    {
+      "kind": "code",
+      "text": "bash scripts/install.sh \"$HOME/.agents/skills\"",
+      "lang": "sh"
+    },
+    {
+      "kind": "paragraph",
+      "text": "支持 SKILL.md 的 Agent 可从技能目录发现它。Codex 可使用 $figure-forge-sr。其他 Agent 可直接阅读 SKILL.md，在技能根目录调用 CLI，无需解析对话或依赖特定插件。"
+    },
+    {
+      "kind": "quote",
+      "text": "用 figure-forge-sr 把方法图做四倍超分，优先用同目录去字底图和原始文字层，检查最小的变量和箭头后给我 PNG。"
+    },
+    {
+      "kind": "paragraph",
+      "text": "在源仓库独立运行时先执行 bash scripts/setup.sh，再按需选择命令。"
+    },
+    {
+      "kind": "code",
+      "text": "node scripts/figure.cjs scene room.png room-4x.png node scripts/figure.cjs diagram clean.png method-4x.png labels.json node scripts/figure.cjs compress figure.png smaller.png node scripts/figure.cjs verify figure.png smaller.png node tests/check.cjs",
+      "lang": "sh"
+    },
+    {
+      "kind": "paragraph",
+      "text": "成功返回 JSON 和退出码 0。错误返回非零状态。超分的 beforeCompression 指合成后、压缩前的字节数。rgbaEqual 只承诺压缩前后像素相同。生成式重建会推断纹理，不能用于恢复科学测量值。标签布局需要从源图提取并人工或由 Agent 校对。模板、输入限制、其他系统配置"
+    },
+    {
+      "kind": "heading",
+      "text": "本机复现实例"
+    },
+    {
+      "kind": "paragraph",
+      "text": "桌面归档包含原图与去字底图 archive/figures、原始排版脚本和局部对比 archive/work、程序和模型 archive/runtime。归档仅保存在本机。旧脚本保留历史路径，复现请使用下方命令并选择全新输出文件名。"
+    },
+    {
+      "kind": "code",
+      "text": "node scripts/figure.cjs scene archive/figures/01-scene-concept_去字底图.png scene-check.png examples/scene.json node scripts/figure.cjs diagram archive/figures/02-method-draft_去字底图.png method-check.png examples/method.json node scripts/figure.cjs verify archive/figures/01-scene-SR4x-lossless.png scene-check.png node scripts/figure.cjs verify archive/figures/02-method-SR4x-lossless.png method-check.png",
+      "lang": "sh"
+    },
+    {
+      "kind": "paragraph",
+      "text": "原案例在 Apple M5 上两次对照均为 RGBA 完全一致。跨平台字体或推理后端可能产生差异。仓库只提供案例排版模板，未上传原图、PPTX、系统字体或模型权重。"
+    },
+    {
+      "kind": "heading",
+      "text": "依赖"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Real-ESRGAN 采用 NCNN Vulkan macOS 20220424，场景使用 x4plus，插图使用 x4plus-anime，分块 256。OpenType.js 解析本机字体。Sharp 合成并以 PNG 九级自适应过滤编码。OxiPNG 10.2.1 使用优化级别 4。工具包校验值见安装脚本，Node 依赖锁定在 package-lock.json。"
+    }
+  ],
+  "links": [
+    {
+      "url": "SKILL.md",
+      "text": "SKILL.md",
+      "count": 1
+    },
+    {
+      "url": "https://github.com/lovell/sharp",
+      "text": "Sharp",
+      "count": 1
+    },
+    {
+      "url": "https://github.com/opentypejs/opentype.js",
+      "text": "OpenType.js",
+      "count": 1
+    },
+    {
+      "url": "https://github.com/oxipng/oxipng",
+      "text": "OxiPNG",
+      "count": 1
+    },
+    {
+      "url": "https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0",
+      "text": "Real-ESRGAN",
+      "count": 1
+    },
+    {
+      "url": "references/layout.md",
+      "text": "模板、输入限制、其他系统配置",
+      "count": 1
+    }
+  ],
+  "images": [],
+  "inline_code": [],
+  "numbers": [
+    {
+      "value": "0",
+      "count": 1
+    },
+    {
+      "value": "10.2.1",
+      "count": 1
+    },
+    {
+      "value": "20220424",
+      "count": 1
+    },
+    {
+      "value": "22.12",
+      "count": 1
+    },
+    {
+      "value": "256",
+      "count": 1
+    },
+    {
+      "value": "4",
+      "count": 2
+    }
+  ]
+}

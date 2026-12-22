@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use figure-forge-sr in your work, please cite it as below."
+type: software
+title: "figure-forge-sr"
+abstract: "Local 4x super-resolution for scientific figures, vector label relayout at final resolution, lossless PNG compression and pixel-exact RGBA verification. A portable Agent Skill with a local CLI; no API key needed."
+authors:
+  - name: "KTommy-star"
+license: MIT
+repository-code: "https://github.com/KTommy-star/figure-forge-sr"
+url: "https://ktommy-star.github.io/figure-forge-sr/"
+keywords:
+  - agent-skill
+  - super-resolution
+  - scientific-figures
+  - real-esrgan
+  - png
+  - lossless-compression

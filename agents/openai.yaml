@@ -1,0 +1,4 @@
+interface:
+  display_name: "figure-forge-sr"
+  short_description: "科研配图四倍超分辨率、矢量文字重绘与逐像素无损压缩验证"
+  default_prompt: "使用 $figure-forge-sr 处理这张配图，选择适合的模式，检查小字和边缘并输出无损压缩的 PNG。"

@@ -1,0 +1,106 @@
+{
+  "width": 1752,
+  "height": 897,
+  "labels": [
+    {
+      "x": 21,
+      "y": 54,
+      "size": 58,
+      "text": "Synthetic Method Overview",
+      "width": 822,
+      "font": 3,
+      "color": "#091c40",
+      "left": true
+    },
+    {
+      "x": 55,
+      "y": 94,
+      "size": 26,
+      "text": "A synthetic three-step diagram used only to test label layout.",
+      "width": 765,
+      "font": 0,
+      "color": "#101726",
+      "left": true
+    },
+    {
+      "x": 100,
+      "y": 250,
+      "size": 39,
+      "text": "Step 1 · Prepare",
+      "width": 430,
+      "font": 3,
+      "color": "#ffffff",
+      "left": true
+    },
+    {
+      "x": 675,
+      "y": 250,
+      "size": 39,
+      "text": "Step 2 · Transform",
+      "width": 430,
+      "font": 3,
+      "color": "#ffffff",
+      "left": true
+    },
+    {
+      "x": 1260,
+      "y": 250,
+      "size": 39,
+      "text": "Step 3 · Report",
+      "width": 430,
+      "font": 3,
+      "color": "#ffffff",
+      "left": true
+    },
+    {
+      "x": 104,
+      "y": 320,
+      "size": 25,
+      "text": "Input A",
+      "width": 156,
+      "font": 1,
+      "color": "#101726",
+      "left": false
+    },
+    {
+      "x": 466,
+      "y": 320,
+      "size": 25,
+      "text": "Input B",
+      "width": 156,
+      "font": 1,
+      "color": "#101726",
+      "left": false
+    },
+    {
+      "x": 859,
+      "y": 368,
+      "size": 26,
+      "text": "Synthetic intermediate state",
+      "width": 500,
+      "font": 0,
+      "color": "#101726",
+      "left": false
+    },
+    {
+      "x": 1562,
+      "y": 674,
+      "size": 24,
+      "text": "Output: formatted result",
+      "width": 316,
+      "font": 1,
+      "color": "#101726",
+      "left": false
+    },
+    {
+      "x": 168,
+      "y": 872,
+      "size": 30,
+      "text": "Key flow (synthetic example)",
+      "width": 305,
+      "font": 1,
+      "color": "#ffffff",
+      "left": false
+    }
+  ]
+}
